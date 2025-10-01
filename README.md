@@ -23,7 +23,7 @@ To set up the project locally, follow these steps:
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/kokilnit/cvds-prisma-cleaning.git
+git clone https://github.com/kokilnit/CVDs-Prisma-Cleaning.git
 cd cvds-prisma-cleaning
 ```
 
