@@ -1,0 +1,1082 @@
+[
+    {
+        "title":"Enhancing cardiovascular disease classification in ECG spectrograms by using multi-branch CNN",
+        "authors":"Daphin Lilda, S.; Jayaparvathy, R.",
+        "doi":"10.1016\/j.compbiomed.2025.109737",
+        "journal":"Computers in Biology and Medicine",
+        "year":2025.0,
+        "abstract":"Cardiovascular disease (CVD) is caused by the abnormal functioning of the heart which results in a high mortality rate across the globe. The accurate and early prediction of various CVDs from the electrocardiogram (ECG) is vital for the prevention of deaths caused by CVD. Artificial intelligence (AI) is used to categorize and accurately predict various CVDs. Among different AI-based techniques, deep learning (DL)--based approaches are more effective in classifying various CVDs because they extract characteristics directly from the huge amounts of data needed to train the DL network. This paper proposes and compares the performance of a one-dimensional (1D), two-dimensional (2D) convolutional neural network (CNN), and a multi-branch convolutional neural network (MB-CNN) to classify various CVDs, namely, dilated cardiomyopathy (DCM), hypertrophic cardiomyopathy (HCM), myocardial infarction (MI) and coronary artery disease (CAD) from spectrograms of one-dimensional (1D) ECG records. The 1D ECG records are classified using a 1D CNN is proposed which achieves a maximum performance of 97.60\u00a0%. To boost performance, the 1D ECG recordings are converted into 2D-ECG spectrograms via the continuous wavelet transform (CWT) and classified based on the proposed 2D-CNN with a maximum accuracy of 98.46\u00a0%. To further improve the classification performance, the obtained 2D- ECG spectrograms are classified using the proposed MB-CNN containing multiple branches which can capture various degrees of abstraction leading to a precise classification. The proposed approach using the MB-CNN model obtains an average test accuracy of 99.34\u00a0% for the classifications of five types of CVDs and 99.22\u00a0% for the classification of 5 classes of ECGs in the MIT-BIH database.",
+        "url":null,
+        "language":"eng",
+        "original_data_full":{
+            "id":"http:\/\/zotero.org\/users\/17373037\/items\/THRH2YCV",
+            "type":"article-journal",
+            "abstract":"Cardiovascular disease (CVD) is caused by the abnormal functioning of the heart which results in a high mortality rate across the globe. The accurate and early prediction of various CVDs from the electrocardiogram (ECG) is vital for the prevention of deaths caused by CVD. Artificial intelligence (AI) is used to categorize and accurately predict various CVDs. Among different AI-based techniques, deep learning (DL)--based approaches are more effective in classifying various CVDs because they extract characteristics directly from the huge amounts of data needed to train the DL network. This paper proposes and compares the performance of a one-dimensional (1D), two-dimensional (2D) convolutional neural network (CNN), and a multi-branch convolutional neural network (MB-CNN) to classify various CVDs, namely, dilated cardiomyopathy (DCM), hypertrophic cardiomyopathy (HCM), myocardial infarction (MI) and coronary artery disease (CAD) from spectrograms of one-dimensional (1D) ECG records. The 1D ECG records are classified using a 1D CNN is proposed which achieves a maximum performance of 97.60\u00a0%. To boost performance, the 1D ECG recordings are converted into 2D-ECG spectrograms via the continuous wavelet transform (CWT) and classified based on the proposed 2D-CNN with a maximum accuracy of 98.46\u00a0%. To further improve the classification performance, the obtained 2D- ECG spectrograms are classified using the proposed MB-CNN containing multiple branches which can capture various degrees of abstraction leading to a precise classification. The proposed approach using the MB-CNN model obtains an average test accuracy of 99.34\u00a0% for the classifications of five types of CVDs and 99.22\u00a0% for the classification of 5 classes of ECGs in the MIT-BIH database.",
+            "container-title":"Computers in Biology and Medicine",
+            "DOI":"10.1016\/j.compbiomed.2025.109737",
+            "ISSN":"1879-0534",
+            "journalAbbreviation":"Comput Biol Med",
+            "language":"eng",
+            "note":"PMID: 39864336",
+            "page":"109737",
+            "source":"PubMed",
+            "title":"Enhancing cardiovascular disease classification in ECG spectrograms by using multi-branch CNN",
+            "volume":"186",
+            "author":[
+                {
+                    "family":"Daphin Lilda",
+                    "given":"S."
+                },
+                {
+                    "family":"Jayaparvathy",
+                    "given":"R."
+                }
+            ],
+            "issued":{
+                "date-parts":[
+                    [
+                        "2025",
+                        3
+                    ]
+                ]
+            }
+        }
+    },
+    {
+        "title":"Clinical-level screening of sleep apnea syndrome with single-lead ECG alone is achievable using machine learning with appropriate time windows",
+        "authors":"Yamane, Takahiro; Fujii, Masanori; Morita, Mizuki",
+        "doi":"10.1007\/s11325-025-03316-0",
+        "journal":"Sleep and Breathing",
+        "year":2025.0,
+        "abstract":"Abstract\n            \n              Purpose\n              To establish a simple and noninvasive screening test for sleep apnea (SA) that imposes less burden on potential patients. The specific objective of this study was to verify the effectiveness of past and future single-lead electrocardiogram (ECG) data from SA occurrence sites in improving the estimation accuracy of SA and sleep apnea syndrome (SAS) using machine learning.\n            \n            \n              Methods\n              The Apnea-ECG dataset comprising 70 ECG recordings was used to construct various machine-learning models. The time window size was adjusted based on the accuracy of SA detection, and the performance of SA detection and SAS diagnosis (apnea\u2012hypopnea index\u2009\u2265\u20095 was considered SAS) was compared.\n            \n            \n              Results\n              Using ECG data from a few minutes before and after the occurrence of SAs improved the estimation accuracy of SA and SAS in all machine learning models. The optimal range of the time window and achieved accuracy for SAS varied by model; however, the sensitivity ranged from 95.7 to 100%, and the specificity ranged from 91.7 to 100%.\n            \n            \n              Conclusions\n              ECG data from a few minutes before and after SA occurrence were effective in SA detection and SAS diagnosis, confirming that SA is a continuous phenomenon and that SA affects heart function over a few minutes before and after SA occurrence. Screening tests for SAS, using data obtained from single-lead ECGs with appropriate past and future time windows, should be performed with clinical-level accuracy.",
+        "url":"https:\/\/link.springer.com\/10.1007\/s11325-025-03316-0",
+        "language":"en",
+        "original_data_full":{
+            "id":"http:\/\/zotero.org\/users\/17373037\/items\/SFJ9W2MW",
+            "type":"article-journal",
+            "abstract":"Abstract\n            \n              Purpose\n              To establish a simple and noninvasive screening test for sleep apnea (SA) that imposes less burden on potential patients. The specific objective of this study was to verify the effectiveness of past and future single-lead electrocardiogram (ECG) data from SA occurrence sites in improving the estimation accuracy of SA and sleep apnea syndrome (SAS) using machine learning.\n            \n            \n              Methods\n              The Apnea-ECG dataset comprising 70 ECG recordings was used to construct various machine-learning models. The time window size was adjusted based on the accuracy of SA detection, and the performance of SA detection and SAS diagnosis (apnea\u2012hypopnea index\u2009\u2265\u20095 was considered SAS) was compared.\n            \n            \n              Results\n              Using ECG data from a few minutes before and after the occurrence of SAs improved the estimation accuracy of SA and SAS in all machine learning models. The optimal range of the time window and achieved accuracy for SAS varied by model; however, the sensitivity ranged from 95.7 to 100%, and the specificity ranged from 91.7 to 100%.\n            \n            \n              Conclusions\n              ECG data from a few minutes before and after SA occurrence were effective in SA detection and SAS diagnosis, confirming that SA is a continuous phenomenon and that SA affects heart function over a few minutes before and after SA occurrence. Screening tests for SAS, using data obtained from single-lead ECGs with appropriate past and future time windows, should be performed with clinical-level accuracy.",
+            "container-title":"Sleep and Breathing",
+            "DOI":"10.1007\/s11325-025-03316-0",
+            "ISSN":"1520-9512, 1522-1709",
+            "issue":"2",
+            "journalAbbreviation":"Sleep Breath",
+            "language":"en",
+            "page":"156",
+            "source":"DOI.org (Crossref)",
+            "title":"Clinical-level screening of sleep apnea syndrome with single-lead ECG alone is achievable using machine learning with appropriate time windows",
+            "URL":"https:\/\/link.springer.com\/10.1007\/s11325-025-03316-0",
+            "volume":"29",
+            "author":[
+                {
+                    "family":"Yamane",
+                    "given":"Takahiro"
+                },
+                {
+                    "family":"Fujii",
+                    "given":"Masanori"
+                },
+                {
+                    "family":"Morita",
+                    "given":"Mizuki"
+                }
+            ],
+            "accessed":{
+                "date-parts":[
+                    [
+                        "2025",
+                        6,
+                        13
+                    ]
+                ]
+            },
+            "issued":{
+                "date-parts":[
+                    [
+                        "2025",
+                        5
+                    ]
+                ]
+            }
+        }
+    },
+    {
+        "title":"Novel Hellinger clustering method for efficient ECG optimized classification",
+        "authors":"Rfys, Rawaa R.; Al-Shammary, Dhiah; Mahdi, Ahmed M.; Sufi, Fahim",
+        "doi":"10.1007\/s41870-024-02312-z",
+        "journal":"International Journal of Information Technology",
+        "year":2025.0,
+        "abstract":"Abstract\n            This paper develops a new clustering technique based on Hellinger distance (HD) that can improve the Particle Swarm Optimization (PSO) search. Selection of features plays an important role in disease detection. Evidently, most machine learning algorithms are unable to accurately identify the optimal features in medical datasets due to the complexity of the data. The main objective of utilizing Hellinger distance is to partition dataset into two groups that are both highly similar and harmonious. Consequently, improve the accuracy of the proposed system by applying particle swarm optimization (PSO) to select more effective features. Technically, the extracted features from compiled MIT-BIH Arrhythmia dataset are applied to Minkowski classifier and several machine learning algorithms: KNN, DT, SVM, RF, and NB.\u00a0The experiments demonstrated that the suggested model improves performance for classifying ECG signals by increasing accuracy, which reflects the importance of the modification made.",
+        "url":"https:\/\/link.springer.com\/10.1007\/s41870-024-02312-z",
+        "language":"en",
+        "original_data_full":{
+            "id":"http:\/\/zotero.org\/users\/17373037\/items\/MVZGNDIK",
+            "type":"article-journal",
+            "abstract":"Abstract\n            This paper develops a new clustering technique based on Hellinger distance (HD) that can improve the Particle Swarm Optimization (PSO) search. Selection of features plays an important role in disease detection. Evidently, most machine learning algorithms are unable to accurately identify the optimal features in medical datasets due to the complexity of the data. The main objective of utilizing Hellinger distance is to partition dataset into two groups that are both highly similar and harmonious. Consequently, improve the accuracy of the proposed system by applying particle swarm optimization (PSO) to select more effective features. Technically, the extracted features from compiled MIT-BIH Arrhythmia dataset are applied to Minkowski classifier and several machine learning algorithms: KNN, DT, SVM, RF, and NB.\u00a0The experiments demonstrated that the suggested model improves performance for classifying ECG signals by increasing accuracy, which reflects the importance of the modification made.",
+            "container-title":"International Journal of Information Technology",
+            "DOI":"10.1007\/s41870-024-02312-z",
+            "ISSN":"2511-2104, 2511-2112",
+            "issue":"1",
+            "journalAbbreviation":"Int. j. inf. tecnol.",
+            "language":"en",
+            "page":"237-245",
+            "source":"DOI.org (Crossref)",
+            "title":"Novel Hellinger clustering method for efficient ECG optimized classification",
+            "URL":"https:\/\/link.springer.com\/10.1007\/s41870-024-02312-z",
+            "volume":"17",
+            "author":[
+                {
+                    "family":"Rfys",
+                    "given":"Rawaa R."
+                },
+                {
+                    "family":"Al-Shammary",
+                    "given":"Dhiah"
+                },
+                {
+                    "family":"Mahdi",
+                    "given":"Ahmed M."
+                },
+                {
+                    "family":"Sufi",
+                    "given":"Fahim"
+                }
+            ],
+            "accessed":{
+                "date-parts":[
+                    [
+                        "2025",
+                        6,
+                        13
+                    ]
+                ]
+            },
+            "issued":{
+                "date-parts":[
+                    [
+                        "2025",
+                        1
+                    ]
+                ]
+            }
+        }
+    },
+    {
+        "title":"ECG-based machine learning model for AF identification in patients with first ischemic stroke",
+        "authors":"Yu, Chih-Chieh; Peng, Yu-Qi; Lin, Chen; Chiang, Chia-Hsin; Liu, Chih-Min; Lin, Yenn-Jiang; Lin, Lian-Yu; Lo, Men-Tzung",
+        "doi":"10.1177\/17474930241302272",
+        "journal":"International Journal of Stroke: Official Journal of the International Stroke Society",
+        "year":2025.0,
+        "abstract":"BACKGROUND: The recurrence rate of strokes associated with atrial fibrillation (AF) can be substantially reduced through the administration of oral anticoagulants. However, previous studies have not demonstrated a clear benefit from the universal application of oral anticoagulants in patients with embolic stroke of undetermined source. Timely detection of AF remains a challenge in patients with stroke.\nAIM: This study aims to develop a convolutional neural network (CNN) model to accurately identify patients with AF using a 12-lead sinus-rhythm electrocardiogram (ECG) recorded around the time of the first ischemic stroke. In addition, this study also evaluates the model's ability to predict future occurrence of AF.\nMETHODS: A CNN model was trained with ECG data from patients at Taipei Veterans General Hospital. External validation was performed on ischemic stroke patients from National Taiwan University Hospital. The model's performance was assessed for detecting AF at the stroke event and predicting future AF occurrences.\nRESULTS: The model demonstrated an area under curve (AUC) of 0.91 for internal validation and 0.69 for external validation in identifying AF at the stroke event, with sensitivity and negative predictive value both achieving 97%. Kaplan-Meier survival analysis of patients without a prior diagnosis of AF revealed a significant increase in future AF incidence among the high-risk group identified by the model (adjusted hazard ratio: 4.06; 95% confidence interval: 2.74-6.00).\nCONCLUSIONS: The CNN model effectively identifies AF in stroke patients using 12-lead ECGs and predicts future AF events, facilitating early anticoagulation therapy and potentially reducing recurrent stroke risk. Further prospective studies are warranted to confirm these findings.",
+        "url":null,
+        "language":"eng",
+        "original_data_full":{
+            "id":"http:\/\/zotero.org\/users\/17373037\/items\/7ABQTHZB",
+            "type":"article-journal",
+            "abstract":"BACKGROUND: The recurrence rate of strokes associated with atrial fibrillation (AF) can be substantially reduced through the administration of oral anticoagulants. However, previous studies have not demonstrated a clear benefit from the universal application of oral anticoagulants in patients with embolic stroke of undetermined source. Timely detection of AF remains a challenge in patients with stroke.\nAIM: This study aims to develop a convolutional neural network (CNN) model to accurately identify patients with AF using a 12-lead sinus-rhythm electrocardiogram (ECG) recorded around the time of the first ischemic stroke. In addition, this study also evaluates the model's ability to predict future occurrence of AF.\nMETHODS: A CNN model was trained with ECG data from patients at Taipei Veterans General Hospital. External validation was performed on ischemic stroke patients from National Taiwan University Hospital. The model's performance was assessed for detecting AF at the stroke event and predicting future AF occurrences.\nRESULTS: The model demonstrated an area under curve (AUC) of 0.91 for internal validation and 0.69 for external validation in identifying AF at the stroke event, with sensitivity and negative predictive value both achieving 97%. Kaplan-Meier survival analysis of patients without a prior diagnosis of AF revealed a significant increase in future AF incidence among the high-risk group identified by the model (adjusted hazard ratio: 4.06; 95% confidence interval: 2.74-6.00).\nCONCLUSIONS: The CNN model effectively identifies AF in stroke patients using 12-lead ECGs and predicts future AF events, facilitating early anticoagulation therapy and potentially reducing recurrent stroke risk. Further prospective studies are warranted to confirm these findings.",
+            "container-title":"International Journal of Stroke: Official Journal of the International Stroke Society",
+            "DOI":"10.1177\/17474930241302272",
+            "ISSN":"1747-4949",
+            "issue":"4",
+            "journalAbbreviation":"Int J Stroke",
+            "language":"eng",
+            "note":"PMID: 39533802",
+            "page":"411-418",
+            "source":"PubMed",
+            "title":"ECG-based machine learning model for AF identification in patients with first ischemic stroke",
+            "volume":"20",
+            "author":[
+                {
+                    "family":"Yu",
+                    "given":"Chih-Chieh"
+                },
+                {
+                    "family":"Peng",
+                    "given":"Yu-Qi"
+                },
+                {
+                    "family":"Lin",
+                    "given":"Chen"
+                },
+                {
+                    "family":"Chiang",
+                    "given":"Chia-Hsin"
+                },
+                {
+                    "family":"Liu",
+                    "given":"Chih-Min"
+                },
+                {
+                    "family":"Lin",
+                    "given":"Yenn-Jiang"
+                },
+                {
+                    "family":"Lin",
+                    "given":"Lian-Yu"
+                },
+                {
+                    "family":"Lo",
+                    "given":"Men-Tzung"
+                }
+            ],
+            "issued":{
+                "date-parts":[
+                    [
+                        "2025",
+                        4
+                    ]
+                ]
+            }
+        }
+    },
+    {
+        "title":"Optimizing heart disease diagnosis with advanced machine learning models: a comparison of predictive performance",
+        "authors":"Teja, M Darshan; Rayalu, G Mokesh",
+        "doi":"10.1186\/s12872-025-04627-6",
+        "journal":"BMC Cardiovascular Disorders",
+        "year":2025.0,
+        "abstract":"Abstract\n            Cardiovascular disease is the leading cause of mortality globally, necessitating precise and prompt predictive instruments to enhance patient outcomes. In recent years, machine learning methodologies have demonstrated significant potential in enhancing the precision and efficacy of health-related predictions, especially in the identification of heart disease. The dataset used in this study came from the UC Irvine Machine Learning Repository and included data from Cleveland, Switzerland, Hungary, Long Beach, and Statlog. We selected seven of the 1,190 cases, each with 12 attributes, for analysis. We used different machine learning models, like Random Forest, K-Nearest Neighbors, Logistic Regression, Na\u00efve Bayes, Gradient Boosting, AdaBoost, XGBoost, and Bagged Trees, to check performance using accuracy, precision, recall, F1-score, and ROC-AUC. K-fold cross-validation (K\u2009=\u200910, K\u2009=\u20095) was conducted to guarantee the robustness and generalizability of these models. Random Forest exhibited remarkable stability, attaining 94% accuracy with K\u2009=\u200910 and 92% with K\u2009=\u20095, whereas XGBoost had a minor decrease during cross-validation (90% for K\u2009=\u200910, 89% for K\u2009=\u20095). KNN demonstrated possible overfitting, evidenced by a notable decline in accuracy (71% for K\u2009=\u200910, 72% for K\u2009=\u20095). XGBoost and Bagged Trees achieved the highest accuracy of 93%, followed by Random Forest and KNN at 91%. Furthermore, Random Forest and Bagged Trees exhibited the highest ROC-AUC values at 95%, and XGBoost demonstrated a ROC-AUC of 94%. The results demonstrate the effectiveness of ensemble methods in predicting cardiac diseases, along with the potential for future advancement through the incorporation of hybrid models and advanced survival analysis techniques.",
+        "url":"https:\/\/bmccardiovascdisord.biomedcentral.com\/articles\/10.1186\/s12872-025-04627-6",
+        "language":"en",
+        "original_data_full":{
+            "id":"http:\/\/zotero.org\/users\/17373037\/items\/VGQBTKB2",
+            "type":"article-journal",
+            "abstract":"Abstract\n            Cardiovascular disease is the leading cause of mortality globally, necessitating precise and prompt predictive instruments to enhance patient outcomes. In recent years, machine learning methodologies have demonstrated significant potential in enhancing the precision and efficacy of health-related predictions, especially in the identification of heart disease. The dataset used in this study came from the UC Irvine Machine Learning Repository and included data from Cleveland, Switzerland, Hungary, Long Beach, and Statlog. We selected seven of the 1,190 cases, each with 12 attributes, for analysis. We used different machine learning models, like Random Forest, K-Nearest Neighbors, Logistic Regression, Na\u00efve Bayes, Gradient Boosting, AdaBoost, XGBoost, and Bagged Trees, to check performance using accuracy, precision, recall, F1-score, and ROC-AUC. K-fold cross-validation (K\u2009=\u200910, K\u2009=\u20095) was conducted to guarantee the robustness and generalizability of these models. Random Forest exhibited remarkable stability, attaining 94% accuracy with K\u2009=\u200910 and 92% with K\u2009=\u20095, whereas XGBoost had a minor decrease during cross-validation (90% for K\u2009=\u200910, 89% for K\u2009=\u20095). KNN demonstrated possible overfitting, evidenced by a notable decline in accuracy (71% for K\u2009=\u200910, 72% for K\u2009=\u20095). XGBoost and Bagged Trees achieved the highest accuracy of 93%, followed by Random Forest and KNN at 91%. Furthermore, Random Forest and Bagged Trees exhibited the highest ROC-AUC values at 95%, and XGBoost demonstrated a ROC-AUC of 94%. The results demonstrate the effectiveness of ensemble methods in predicting cardiac diseases, along with the potential for future advancement through the incorporation of hybrid models and advanced survival analysis techniques.",
+            "container-title":"BMC Cardiovascular Disorders",
+            "DOI":"10.1186\/s12872-025-04627-6",
+            "ISSN":"1471-2261",
+            "issue":"1",
+            "journalAbbreviation":"BMC Cardiovasc Disord",
+            "language":"en",
+            "page":"212",
+            "source":"DOI.org (Crossref)",
+            "title":"Optimizing heart disease diagnosis with advanced machine learning models: a comparison of predictive performance",
+            "title-short":"Optimizing heart disease diagnosis with advanced machine learning models",
+            "URL":"https:\/\/bmccardiovascdisord.biomedcentral.com\/articles\/10.1186\/s12872-025-04627-6",
+            "volume":"25",
+            "author":[
+                {
+                    "family":"Teja",
+                    "given":"M Darshan"
+                },
+                {
+                    "family":"Rayalu",
+                    "given":"G Mokesh"
+                }
+            ],
+            "accessed":{
+                "date-parts":[
+                    [
+                        "2025",
+                        6,
+                        13
+                    ]
+                ]
+            },
+            "issued":{
+                "date-parts":[
+                    [
+                        "2025",
+                        3,
+                        22
+                    ]
+                ]
+            }
+        }
+    },
+    {
+        "title":"FADLEC: feature extraction and arrhythmia classification using deep learning from electrocardiograph signals",
+        "authors":"Lamba, Sumita; Kumar, Satender; Diwakar, Manoj",
+        "doi":"10.1007\/s44163-025-00290-0",
+        "journal":"Discover Artificial Intelligence",
+        "year":2025.0,
+        "abstract":"Abstract\n            Classifying arrhythmia is an essential step in the diagnosis and monitoring of cardiovascular illness. Deep learning (DL) models are trained on the electro-cardiogram recordings found in the ECG signal dataset to accurately classify arrhythmia into five groups: Normal (N), Fusion (F), Supraventricular (S), Ventricular (V), and Unknown (Q). In the proposed work, Ant Colony Optimization (ACO) to fine-tune the hyperparameter of two potent Deep Learning (DL) architectures, Bidirectional Long Short-Term Memory (Bi-LSTM) and Fully Convolutional Network (FCN) is utilised. Initially, ECG signals are pre-processed, where Multi-Resolution Wavelet-based techniques are applied for noise removal. Afterwards, the Stationary Wavelet-Hilbert transform (SW-HT) is applied for feature extraction. Next, training, validation, and testing sets are created from the extracted feature set. After performing data balancing using the SMOTE (Synthetic Minority Over-sampling Technique) algorithm, classification using optimized deep learning models is performed. With an overall accuracy of 98.9% (ACoBi-LSTM) and 99.1% (ACoFCN) on the 5-Class (N, S, V, F, Q) arrhythmia classification in the MIT-BIH dataset, the proposed model\u2019s performance is compared and analyzed against the existing methods.",
+        "url":"https:\/\/link.springer.com\/10.1007\/s44163-025-00290-0",
+        "language":"en",
+        "original_data_full":{
+            "id":"http:\/\/zotero.org\/users\/17373037\/items\/PY7BJB83",
+            "type":"article-journal",
+            "abstract":"Abstract\n            Classifying arrhythmia is an essential step in the diagnosis and monitoring of cardiovascular illness. Deep learning (DL) models are trained on the electro-cardiogram recordings found in the ECG signal dataset to accurately classify arrhythmia into five groups: Normal (N), Fusion (F), Supraventricular (S), Ventricular (V), and Unknown (Q). In the proposed work, Ant Colony Optimization (ACO) to fine-tune the hyperparameter of two potent Deep Learning (DL) architectures, Bidirectional Long Short-Term Memory (Bi-LSTM) and Fully Convolutional Network (FCN) is utilised. Initially, ECG signals are pre-processed, where Multi-Resolution Wavelet-based techniques are applied for noise removal. Afterwards, the Stationary Wavelet-Hilbert transform (SW-HT) is applied for feature extraction. Next, training, validation, and testing sets are created from the extracted feature set. After performing data balancing using the SMOTE (Synthetic Minority Over-sampling Technique) algorithm, classification using optimized deep learning models is performed. With an overall accuracy of 98.9% (ACoBi-LSTM) and 99.1% (ACoFCN) on the 5-Class (N, S, V, F, Q) arrhythmia classification in the MIT-BIH dataset, the proposed model\u2019s performance is compared and analyzed against the existing methods.",
+            "container-title":"Discover Artificial Intelligence",
+            "DOI":"10.1007\/s44163-025-00290-0",
+            "ISSN":"2731-0809",
+            "issue":"1",
+            "journalAbbreviation":"Discov Artif Intell",
+            "language":"en",
+            "page":"82",
+            "source":"DOI.org (Crossref)",
+            "title":"FADLEC: feature extraction and arrhythmia classification using deep learning from electrocardiograph signals",
+            "title-short":"FADLEC",
+            "URL":"https:\/\/link.springer.com\/10.1007\/s44163-025-00290-0",
+            "volume":"5",
+            "author":[
+                {
+                    "family":"Lamba",
+                    "given":"Sumita"
+                },
+                {
+                    "family":"Kumar",
+                    "given":"Satender"
+                },
+                {
+                    "family":"Diwakar",
+                    "given":"Manoj"
+                }
+            ],
+            "accessed":{
+                "date-parts":[
+                    [
+                        "2025",
+                        6,
+                        16
+                    ]
+                ]
+            },
+            "issued":{
+                "date-parts":[
+                    [
+                        "2025",
+                        5,
+                        29
+                    ]
+                ]
+            }
+        }
+    },
+    {
+        "title":"Ensemble Deep Learning Algorithm for Structural Heart Disease Screening Using\u00a0Electrocardiographic Images: PRESENT SHD",
+        "authors":"Dhingra, Lovedeep S.; Aminorroaya, Arya; Sangha, Veer; Pedroso, Aline F.; Shankar, Sumukh Vasisht; Coppi, Andreas; Foppa, Murilo; Brant, Luisa C. C.; Barreto, Sandhi M.; Ribeiro, Antonio Luiz P.; Krumholz, Harlan M.; Oikonomou, Evangelos K.; Khera, Rohan",
+        "doi":"10.1016\/j.jacc.2025.01.030",
+        "journal":"Journal of the American College of Cardiology",
+        "year":2025.0,
+        "abstract":"BACKGROUND: Identifying structural heart diseases (SHDs) early can change the course of the disease, but their diagnosis requires cardiac imaging, which is limited in accessibility.\nOBJECTIVES: The purpose of this study was to leverage images of 12-lead electrocardiograms (ECGs) for automated detection and prediction of multiple SHDs using an ensemble deep learning approach.\nMETHODS: We developed a series of convolutional neural network models for detecting a range of individual SHDs from images of ECGs with SHDs defined by transthoracic echocardiograms performed within 30\u00a0days of the ECG at the Yale New Haven Hospital (YNHH). SHDs were defined as left ventricular ejection fraction\u00a0<40%, moderate-to-severe left-sided valvular disease (aortic\/mitral stenosis or regurgitation), or severe left ventricular hypertrophy (interventricular septal diameter at end-diastole >1.5\u00a0cm and diastolic dysfunction). We developed an ensemble XGBoost model, PRESENT-SHD (Practical scREening using ENsemble machine learning sTrategy for SHD detection), as a composite screen across all SHDs. We validated PRESENT-SHD at 4 U.S. hospitals and the prospective, population-based ELSA-Brasil (Brazilian Longitudinal Study of Adult Health) cohort, with concurrent protocolized ECGs and transthoracic echocardiograms. We also used PRESENT-SHD for risk stratification of new-onset SHD or heart failure (HF) in clinical cohorts and the population-based UK Biobank.\nRESULTS: The models were developed using 261,228 ECGs from 93,693 YNHH patients and evaluated on a single ECG from 11,023 individuals at YNHH (19% with SHD), 44,591 across external hospitals (20%-27% with SHD), and 3,014 in the ELSA-Brasil (3% with SHD). In the held-out test set, PRESENT-SHD demonstrated an area under the receiver-operating characteristic curve (AUROC) of 0.886 (95%\u00a0CI: 0.877-894), 90% sensitivity, and 66% specificity. At hospital-based sites, PRESENT-SHD had AUROCs ranging from 0.854 to 0.900, with sensitivities and specificities of 93% to 96% and 51% to 56%, respectively. The model generalized well to ELSA-Brasil (AUROC 0.853 [95%\u00a0CI: 0.811-0.897], 88% sensitivity, 62% specificity). PRESENT-SHD demonstrated consistent performance across demographic subgroups, novel ECG formats, and smartphone photographs of ECGs from monitors and printouts. A positive PRESENT-SHD screen portended a 2- to 4-fold higher risk of new-onset SHD\/heart failure, independent of demographics, comorbidities, and the competing risk of death across clinical sites and UK Biobank, with high predictive discrimination.\nCONCLUSIONS: We developed and validated PRESENT-SHD, an AI-ECG tool identifying a range of SHD using images of 12-lead ECGs, representing a robust, scalable, and accessible modality for automated SHD screening and risk stratification.",
+        "url":null,
+        "language":"eng",
+        "original_data_full":{
+            "id":"http:\/\/zotero.org\/users\/17373037\/items\/K6354RZG",
+            "type":"article-journal",
+            "abstract":"BACKGROUND: Identifying structural heart diseases (SHDs) early can change the course of the disease, but their diagnosis requires cardiac imaging, which is limited in accessibility.\nOBJECTIVES: The purpose of this study was to leverage images of 12-lead electrocardiograms (ECGs) for automated detection and prediction of multiple SHDs using an ensemble deep learning approach.\nMETHODS: We developed a series of convolutional neural network models for detecting a range of individual SHDs from images of ECGs with SHDs defined by transthoracic echocardiograms performed within 30\u00a0days of the ECG at the Yale New Haven Hospital (YNHH). SHDs were defined as left ventricular ejection fraction\u00a0<40%, moderate-to-severe left-sided valvular disease (aortic\/mitral stenosis or regurgitation), or severe left ventricular hypertrophy (interventricular septal diameter at end-diastole >1.5\u00a0cm and diastolic dysfunction). We developed an ensemble XGBoost model, PRESENT-SHD (Practical scREening using ENsemble machine learning sTrategy for SHD detection), as a composite screen across all SHDs. We validated PRESENT-SHD at 4 U.S. hospitals and the prospective, population-based ELSA-Brasil (Brazilian Longitudinal Study of Adult Health) cohort, with concurrent protocolized ECGs and transthoracic echocardiograms. We also used PRESENT-SHD for risk stratification of new-onset SHD or heart failure (HF) in clinical cohorts and the population-based UK Biobank.\nRESULTS: The models were developed using 261,228 ECGs from 93,693 YNHH patients and evaluated on a single ECG from 11,023 individuals at YNHH (19% with SHD), 44,591 across external hospitals (20%-27% with SHD), and 3,014 in the ELSA-Brasil (3% with SHD). In the held-out test set, PRESENT-SHD demonstrated an area under the receiver-operating characteristic curve (AUROC) of 0.886 (95%\u00a0CI: 0.877-894), 90% sensitivity, and 66% specificity. At hospital-based sites, PRESENT-SHD had AUROCs ranging from 0.854 to 0.900, with sensitivities and specificities of 93% to 96% and 51% to 56%, respectively. The model generalized well to ELSA-Brasil (AUROC 0.853 [95%\u00a0CI: 0.811-0.897], 88% sensitivity, 62% specificity). PRESENT-SHD demonstrated consistent performance across demographic subgroups, novel ECG formats, and smartphone photographs of ECGs from monitors and printouts. A positive PRESENT-SHD screen portended a 2- to 4-fold higher risk of new-onset SHD\/heart failure, independent of demographics, comorbidities, and the competing risk of death across clinical sites and UK Biobank, with high predictive discrimination.\nCONCLUSIONS: We developed and validated PRESENT-SHD, an AI-ECG tool identifying a range of SHD using images of 12-lead ECGs, representing a robust, scalable, and accessible modality for automated SHD screening and risk stratification.",
+            "container-title":"Journal of the American College of Cardiology",
+            "DOI":"10.1016\/j.jacc.2025.01.030",
+            "ISSN":"1558-3597",
+            "issue":"12",
+            "journalAbbreviation":"J Am Coll Cardiol",
+            "language":"eng",
+            "note":"PMID: 40139886",
+            "page":"1302-1313",
+            "source":"PubMed",
+            "title":"Ensemble Deep Learning Algorithm for Structural Heart Disease Screening Using\u00a0Electrocardiographic Images: PRESENT SHD",
+            "title-short":"Ensemble Deep Learning Algorithm for Structural Heart Disease Screening Using\u00a0Electrocardiographic Images",
+            "volume":"85",
+            "author":[
+                {
+                    "family":"Dhingra",
+                    "given":"Lovedeep S."
+                },
+                {
+                    "family":"Aminorroaya",
+                    "given":"Arya"
+                },
+                {
+                    "family":"Sangha",
+                    "given":"Veer"
+                },
+                {
+                    "family":"Pedroso",
+                    "given":"Aline F."
+                },
+                {
+                    "family":"Shankar",
+                    "given":"Sumukh Vasisht"
+                },
+                {
+                    "family":"Coppi",
+                    "given":"Andreas"
+                },
+                {
+                    "family":"Foppa",
+                    "given":"Murilo"
+                },
+                {
+                    "family":"Brant",
+                    "given":"Luisa C. C."
+                },
+                {
+                    "family":"Barreto",
+                    "given":"Sandhi M."
+                },
+                {
+                    "family":"Ribeiro",
+                    "given":"Antonio Luiz P."
+                },
+                {
+                    "family":"Krumholz",
+                    "given":"Harlan M."
+                },
+                {
+                    "family":"Oikonomou",
+                    "given":"Evangelos K."
+                },
+                {
+                    "family":"Khera",
+                    "given":"Rohan"
+                }
+            ],
+            "issued":{
+                "date-parts":[
+                    [
+                        "2025",
+                        4,
+                        1
+                    ]
+                ]
+            }
+        }
+    },
+    {
+        "title":"Integrating deep learning with ECG, heart rate variability and demographic data for improved detection of atrial fibrillation",
+        "authors":"Rawshani, Araz; Rawshani, Aidin; Smith, Gustav; Boren, Jan; Bhatt, Deepak L.; B\u00f6rjesson, Mats; Engdahl, Johan; Kelly, Peter; Louca, Antros; Ramunddal, Truls; Andersson, Erik; Omerovic, Elmir; Mandalenakis, Zacharias; Gupta, Vibha",
+        "doi":"10.1136\/openhrt-2025-003185",
+        "journal":"Open Heart",
+        "year":2025.0,
+        "abstract":"BACKGROUND: Atrial fibrillation (AF) is a common but often undiagnosed condition, increasing the risk of stroke and heart failure. Early detection is crucial, yet traditional methods struggle with AF's transient nature. This study investigates how augmenting ECG data with heart rate variability (HRV) and demographic data (age and sex) can improve AF detection.\nMETHODS: We analysed 35 634 12-lead ECG recordings from three public databases (China Physiological Signal Challenge-Extra, PTB-XL and Georgia), each with physician-validated AF labels. A range of convolutional neural network models, including AlexNet, VGG-16, ResNet and transformers, were tested for AF prediction, enriched with HRV and demographic data to explore the effectiveness of the multimodal approach. Each data modality (ECG, HRV and demographic) was assessed for its contribution to model performance using fivefold cross-validation. Performance improvements were evaluated across key metrics, and saliency maps were generated to provide further insights into model behaviour and identify critical features in AF detection.\nRESULTS: Integrating HRV and demographic data with ECG substantially improved performance. AlexNet and VGG-16 outperformed more complex models, achieving AUROC of 0.9617 (95% CI 0.95 to 0.97) and 0.9668 (95% CI 0.96 to 0.97), respectively. Adding HRV data showed the most significant improvement in sensitivity, with AlexNet increasing from 0.9117 to 0.9225 and VGG-16 from 0.9216 to 0.9225. Combining both HRV and demographic data led to further improvements, with AlexNet achieving a sensitivity of 0.9225 (up from 0.9192 with HRV) and VGG-16 reaching 0.9113 (up from 0.9097 with HRV). The combination of HRV and demographic data resulted in the highest gains in sensitivity and area under the receiver operating characteristic curve. Saliency maps confirmed the models identified key AF features, such as the absence of the P-wave, validating the multimodal approach.\nCONCLUSIONS: AlexNet and VGG-16 excelled in AF detection, with HRV data improving sensitivity, and demographic data providing additional benefits. These results highlight the potential of multimodal approaches, pending further clinical validation.",
+        "url":null,
+        "language":"eng",
+        "original_data_full":{
+            "id":"http:\/\/zotero.org\/users\/17373037\/items\/SAKDWAZS",
+            "type":"article-journal",
+            "abstract":"BACKGROUND: Atrial fibrillation (AF) is a common but often undiagnosed condition, increasing the risk of stroke and heart failure. Early detection is crucial, yet traditional methods struggle with AF's transient nature. This study investigates how augmenting ECG data with heart rate variability (HRV) and demographic data (age and sex) can improve AF detection.\nMETHODS: We analysed 35 634 12-lead ECG recordings from three public databases (China Physiological Signal Challenge-Extra, PTB-XL and Georgia), each with physician-validated AF labels. A range of convolutional neural network models, including AlexNet, VGG-16, ResNet and transformers, were tested for AF prediction, enriched with HRV and demographic data to explore the effectiveness of the multimodal approach. Each data modality (ECG, HRV and demographic) was assessed for its contribution to model performance using fivefold cross-validation. Performance improvements were evaluated across key metrics, and saliency maps were generated to provide further insights into model behaviour and identify critical features in AF detection.\nRESULTS: Integrating HRV and demographic data with ECG substantially improved performance. AlexNet and VGG-16 outperformed more complex models, achieving AUROC of 0.9617 (95% CI 0.95 to 0.97) and 0.9668 (95% CI 0.96 to 0.97), respectively. Adding HRV data showed the most significant improvement in sensitivity, with AlexNet increasing from 0.9117 to 0.9225 and VGG-16 from 0.9216 to 0.9225. Combining both HRV and demographic data led to further improvements, with AlexNet achieving a sensitivity of 0.9225 (up from 0.9192 with HRV) and VGG-16 reaching 0.9113 (up from 0.9097 with HRV). The combination of HRV and demographic data resulted in the highest gains in sensitivity and area under the receiver operating characteristic curve. Saliency maps confirmed the models identified key AF features, such as the absence of the P-wave, validating the multimodal approach.\nCONCLUSIONS: AlexNet and VGG-16 excelled in AF detection, with HRV data improving sensitivity, and demographic data providing additional benefits. These results highlight the potential of multimodal approaches, pending further clinical validation.",
+            "container-title":"Open Heart",
+            "DOI":"10.1136\/openhrt-2025-003185",
+            "ISSN":"2053-3624",
+            "issue":"1",
+            "journalAbbreviation":"Open Heart",
+            "language":"eng",
+            "note":"PMID: 40164487\nPMCID: PMC11962809",
+            "page":"e003185",
+            "source":"PubMed",
+            "title":"Integrating deep learning with ECG, heart rate variability and demographic data for improved detection of atrial fibrillation",
+            "volume":"12",
+            "author":[
+                {
+                    "family":"Rawshani",
+                    "given":"Araz"
+                },
+                {
+                    "family":"Rawshani",
+                    "given":"Aidin"
+                },
+                {
+                    "family":"Smith",
+                    "given":"Gustav"
+                },
+                {
+                    "family":"Boren",
+                    "given":"Jan"
+                },
+                {
+                    "family":"Bhatt",
+                    "given":"Deepak L."
+                },
+                {
+                    "family":"B\u00f6rjesson",
+                    "given":"Mats"
+                },
+                {
+                    "family":"Engdahl",
+                    "given":"Johan"
+                },
+                {
+                    "family":"Kelly",
+                    "given":"Peter"
+                },
+                {
+                    "family":"Louca",
+                    "given":"Antros"
+                },
+                {
+                    "family":"Ramunddal",
+                    "given":"Truls"
+                },
+                {
+                    "family":"Andersson",
+                    "given":"Erik"
+                },
+                {
+                    "family":"Omerovic",
+                    "given":"Elmir"
+                },
+                {
+                    "family":"Mandalenakis",
+                    "given":"Zacharias"
+                },
+                {
+                    "family":"Gupta",
+                    "given":"Vibha"
+                }
+            ],
+            "issued":{
+                "date-parts":[
+                    [
+                        "2025",
+                        3,
+                        31
+                    ]
+                ]
+            }
+        }
+    },
+    {
+        "title":"TQCPat: Tree Quantum Circuit Pattern-based Feature Engineering Model for Automated Arrhythmia Detection using PPG Signals",
+        "authors":"Gelen, Mehmet Ali; Tuncer, Turker; Baygin, Mehmet; Dogan, Sengul; Barua, Prabal Datta; Tan, Ru-San; Acharya, U. R.",
+        "doi":"10.1007\/s10916-025-02169-0",
+        "journal":"Journal of Medical Systems",
+        "year":2025.0,
+        "abstract":"Abstract\n            \n              Background and Purpose\n              Arrhythmia, which presents with irregular and\/or fast\/slow heartbeats, is associated with morbidity and mortality risks. Photoplethysmography (PPG) provides information on volume changes of blood flow and can be used to diagnose arrhythmia. In this work, we have proposed a novel, accurate, self-organized feature engineering model for arrhythmia detection using simple, cost-effective PPG signals.\n            \n            \n              Method\n              We have drawn inspiration from quantum circuits and employed a quantum-inspired feature extraction function \/named the Tree Quantum Circuit Pattern (TQCPat). The proposed system consists of four main stages: (i) multilevel feature extraction using discrete wavelet transform (MDWT) and TQCPat, (ii) feature selection using Chi-squared (Chi2) and neighborhood component analysis (NCA), (iii) classification using k-nearest neighbors (kNN) and support vector machine (SVM) and (iv) information fusion.\n            \n            \n              Results\n              Our proposed TQCPat-based feature engineering model has yielded a classification accuracy of 91.30% using 46,827 PPG signals in classifying six classes with ten-fold cross-validation.\n            \n            \n              Conclusion\n              Our results show that the proposed TQCPat-based model is accurate for arrhythmia classification using PPG signals and can be tested with a large database and more arrhythmia classes.",
+        "url":"https:\/\/link.springer.com\/10.1007\/s10916-025-02169-0",
+        "language":"en",
+        "original_data_full":{
+            "id":"http:\/\/zotero.org\/users\/17373037\/items\/JL6RRLS4",
+            "type":"article-journal",
+            "abstract":"Abstract\n            \n              Background and Purpose\n              Arrhythmia, which presents with irregular and\/or fast\/slow heartbeats, is associated with morbidity and mortality risks. Photoplethysmography (PPG) provides information on volume changes of blood flow and can be used to diagnose arrhythmia. In this work, we have proposed a novel, accurate, self-organized feature engineering model for arrhythmia detection using simple, cost-effective PPG signals.\n            \n            \n              Method\n              We have drawn inspiration from quantum circuits and employed a quantum-inspired feature extraction function \/named the Tree Quantum Circuit Pattern (TQCPat). The proposed system consists of four main stages: (i) multilevel feature extraction using discrete wavelet transform (MDWT) and TQCPat, (ii) feature selection using Chi-squared (Chi2) and neighborhood component analysis (NCA), (iii) classification using k-nearest neighbors (kNN) and support vector machine (SVM) and (iv) information fusion.\n            \n            \n              Results\n              Our proposed TQCPat-based feature engineering model has yielded a classification accuracy of 91.30% using 46,827 PPG signals in classifying six classes with ten-fold cross-validation.\n            \n            \n              Conclusion\n              Our results show that the proposed TQCPat-based model is accurate for arrhythmia classification using PPG signals and can be tested with a large database and more arrhythmia classes.",
+            "container-title":"Journal of Medical Systems",
+            "DOI":"10.1007\/s10916-025-02169-0",
+            "ISSN":"1573-689X",
+            "issue":"1",
+            "journalAbbreviation":"J Med Syst",
+            "language":"en",
+            "page":"38",
+            "source":"DOI.org (Crossref)",
+            "title":"TQCPat: Tree Quantum Circuit Pattern-based Feature Engineering Model for Automated Arrhythmia Detection using PPG Signals",
+            "title-short":"TQCPat",
+            "URL":"https:\/\/link.springer.com\/10.1007\/s10916-025-02169-0",
+            "volume":"49",
+            "author":[
+                {
+                    "family":"Gelen",
+                    "given":"Mehmet Ali"
+                },
+                {
+                    "family":"Tuncer",
+                    "given":"Turker"
+                },
+                {
+                    "family":"Baygin",
+                    "given":"Mehmet"
+                },
+                {
+                    "family":"Dogan",
+                    "given":"Sengul"
+                },
+                {
+                    "family":"Barua",
+                    "given":"Prabal Datta"
+                },
+                {
+                    "family":"Tan",
+                    "given":"Ru-San"
+                },
+                {
+                    "family":"Acharya",
+                    "given":"U. R."
+                }
+            ],
+            "accessed":{
+                "date-parts":[
+                    [
+                        "2025",
+                        6,
+                        16
+                    ]
+                ]
+            },
+            "issued":{
+                "date-parts":[
+                    [
+                        "2025",
+                        3,
+                        24
+                    ]
+                ]
+            }
+        }
+    },
+    {
+        "title":"Raw photoplethysmogram waveforms versus peak-to-peak intervals for machine learning detection of atrial fibrillation: Does waveform matter?",
+        "authors":"Isaksen, Jonas L.; Arildsen, Bolette; Lind, Cathrine; N\u00f8rregaard, Malene; Vernooy, Kevin; Schotten, Ulrich; Jespersen, Thomas; Betz, Konstanze; Hermans, Astrid N. L.; Kanters, J\u00f8rgen K.; Linz, Dominik",
+        "doi":"10.1016\/j.cmpb.2024.108537",
+        "journal":"Computer Methods and Programs in Biomedicine",
+        "year":2025.0,
+        "abstract":"BACKGROUND: Machine learning-based analysis can accurately detect atrial fibrillation (AF) from photoplethysmograms (PPGs), however the computational requirements for analyzing raw PPG waveforms can be significant. The analysis of PPG-derived peak-to-peak intervals may offer a more feasible solution for smartphone deployment, provided the diagnostic utility is comparable.\nAIMS: To compare raw PPG waveforms and PPG-derived peak-to-peak intervals as input signals for machine learning detection of AF.\nMETHODS: We developed specialized neural networks for raw waveform and peak-to-peak interval analyses and trained them on 7,704 PPGs from 106 patients from the TeleCheck-AF project. We evaluated the neural networks on 48,912 PPGs from 416 patients from the VIRTUAL-SAFARI project. We recorded computational requirements, sensitivity, positive predictive value (PPV), and F1 score.\nRESULTS: With 1.6 million trainable parameters, the waveform model was more than 100 times as complex as the interval model (15,513 parameters) and required 19 times more computational power. In external validation, metrics were comparable between the interval and waveform models. For the interval model vs. the waveform model, sensitivity was 91.7 % vs. 81.9 % (p=0.4), PPV was 80.5 % vs. 84.5 % (p=0.3), and F1 score was 85.6 % vs. 81.3 % (p=0.5), respectively.\nCONCLUSION: PPG-derived peak-to-peak intervals and PPG waveforms were equivalent as input signals to neural networks in terms of accurate AF detection. The reduced computational requirements of the interval model make it a more suitable option for deployment on digital end-user devices such as smartphones.",
+        "url":null,
+        "language":"eng",
+        "original_data_full":{
+            "id":"http:\/\/zotero.org\/users\/17373037\/items\/UIQGD3BZ",
+            "type":"article-journal",
+            "abstract":"BACKGROUND: Machine learning-based analysis can accurately detect atrial fibrillation (AF) from photoplethysmograms (PPGs), however the computational requirements for analyzing raw PPG waveforms can be significant. The analysis of PPG-derived peak-to-peak intervals may offer a more feasible solution for smartphone deployment, provided the diagnostic utility is comparable.\nAIMS: To compare raw PPG waveforms and PPG-derived peak-to-peak intervals as input signals for machine learning detection of AF.\nMETHODS: We developed specialized neural networks for raw waveform and peak-to-peak interval analyses and trained them on 7,704 PPGs from 106 patients from the TeleCheck-AF project. We evaluated the neural networks on 48,912 PPGs from 416 patients from the VIRTUAL-SAFARI project. We recorded computational requirements, sensitivity, positive predictive value (PPV), and F1 score.\nRESULTS: With 1.6 million trainable parameters, the waveform model was more than 100 times as complex as the interval model (15,513 parameters) and required 19 times more computational power. In external validation, metrics were comparable between the interval and waveform models. For the interval model vs. the waveform model, sensitivity was 91.7 % vs. 81.9 % (p=0.4), PPV was 80.5 % vs. 84.5 % (p=0.3), and F1 score was 85.6 % vs. 81.3 % (p=0.5), respectively.\nCONCLUSION: PPG-derived peak-to-peak intervals and PPG waveforms were equivalent as input signals to neural networks in terms of accurate AF detection. The reduced computational requirements of the interval model make it a more suitable option for deployment on digital end-user devices such as smartphones.",
+            "container-title":"Computer Methods and Programs in Biomedicine",
+            "DOI":"10.1016\/j.cmpb.2024.108537",
+            "ISSN":"1872-7565",
+            "journalAbbreviation":"Comput Methods Programs Biomed",
+            "language":"eng",
+            "note":"PMID: 39644781",
+            "page":"108537",
+            "source":"PubMed",
+            "title":"Raw photoplethysmogram waveforms versus peak-to-peak intervals for machine learning detection of atrial fibrillation: Does waveform matter?",
+            "title-short":"Raw photoplethysmogram waveforms versus peak-to-peak intervals for machine learning detection of atrial fibrillation",
+            "volume":"260",
+            "author":[
+                {
+                    "family":"Isaksen",
+                    "given":"Jonas L."
+                },
+                {
+                    "family":"Arildsen",
+                    "given":"Bolette"
+                },
+                {
+                    "family":"Lind",
+                    "given":"Cathrine"
+                },
+                {
+                    "family":"N\u00f8rregaard",
+                    "given":"Malene"
+                },
+                {
+                    "family":"Vernooy",
+                    "given":"Kevin"
+                },
+                {
+                    "family":"Schotten",
+                    "given":"Ulrich"
+                },
+                {
+                    "family":"Jespersen",
+                    "given":"Thomas"
+                },
+                {
+                    "family":"Betz",
+                    "given":"Konstanze"
+                },
+                {
+                    "family":"Hermans",
+                    "given":"Astrid N. L."
+                },
+                {
+                    "family":"Kanters",
+                    "given":"J\u00f8rgen K."
+                },
+                {
+                    "family":"Linz",
+                    "given":"Dominik"
+                }
+            ],
+            "issued":{
+                "date-parts":[
+                    [
+                        "2025",
+                        3
+                    ]
+                ]
+            }
+        }
+    },
+    {
+        "title":"A Dual-Modal Wearable Pulse Detection System Integrated with Deep Learning for High-Accuracy and Low-Power Sleep Apnea Monitoring",
+        "authors":"Wang, Jia; Xue, Jiangtao; Zou, Yang; Ma, Yuxin; Xu, Junhan; Li, Yanming; Deng, Fei; Wang, Yiqian; Xing, Kai; Li, Zhou; Zou, Tong",
+        "doi":"10.1002\/advs.202501750",
+        "journal":"Advanced Science (Weinheim, Baden-Wurttemberg, Germany)",
+        "year":2025.0,
+        "abstract":"Despite being a serious health condition that significantly increases cardiovascular and metabolic disease risks, sleep apnea syndrome (SAS) remains largely underdiagnosed. While polysomnography (PSG) remains the gold standard for diagnosis, its clinical application is limited by high costs, complex setup requirements, and sleep quality interference. Although wearable devices using photoplethysmography (PPG) have shown promise in SAS detection, their continuous operation demands substantial power consumption, hindering long-term monitoring capabilities. Here, a dual-modal wearable system is presented integrating a piezoelectric nanogenerator (PENG) and PPG sensor with a biomimetic fingertip structure for SAS detection. A two-stage detection strategy is adopted where the self-powered PENG performs continuous preliminary screening, activating the PPG sensor only when suspicious events are detected. Combined with a Vision Transformer-based deep learning model, the high-accuracy configuration achieves 99.59% accuracy, while the low-power two-stage approach maintained 94.95% accuracy. This dual-modal wearable pulse detection system provides a practical solution for long-term SAS monitoring, overcoming the limitations of traditional PSG while maintaining high detection accuracy. The system's versatility in both home and clinical settings offers the potential for improving early detection rates and treatment outcomes for SAS patients.",
+        "url":null,
+        "language":"eng",
+        "original_data_full":{
+            "id":"http:\/\/zotero.org\/users\/17373037\/items\/DRRH7JJ4",
+            "type":"article-journal",
+            "abstract":"Despite being a serious health condition that significantly increases cardiovascular and metabolic disease risks, sleep apnea syndrome (SAS) remains largely underdiagnosed. While polysomnography (PSG) remains the gold standard for diagnosis, its clinical application is limited by high costs, complex setup requirements, and sleep quality interference. Although wearable devices using photoplethysmography (PPG) have shown promise in SAS detection, their continuous operation demands substantial power consumption, hindering long-term monitoring capabilities. Here, a dual-modal wearable system is presented integrating a piezoelectric nanogenerator (PENG) and PPG sensor with a biomimetic fingertip structure for SAS detection. A two-stage detection strategy is adopted where the self-powered PENG performs continuous preliminary screening, activating the PPG sensor only when suspicious events are detected. Combined with a Vision Transformer-based deep learning model, the high-accuracy configuration achieves 99.59% accuracy, while the low-power two-stage approach maintained 94.95% accuracy. This dual-modal wearable pulse detection system provides a practical solution for long-term SAS monitoring, overcoming the limitations of traditional PSG while maintaining high detection accuracy. The system's versatility in both home and clinical settings offers the potential for improving early detection rates and treatment outcomes for SAS patients.",
+            "container-title":"Advanced Science (Weinheim, Baden-Wurttemberg, Germany)",
+            "DOI":"10.1002\/advs.202501750",
+            "ISSN":"2198-3844",
+            "journalAbbreviation":"Adv Sci (Weinh)",
+            "language":"eng",
+            "note":"PMID: 40298874",
+            "page":"e2501750",
+            "source":"PubMed",
+            "title":"A Dual-Modal Wearable Pulse Detection System Integrated with Deep Learning for High-Accuracy and Low-Power Sleep Apnea Monitoring",
+            "author":[
+                {
+                    "family":"Wang",
+                    "given":"Jia"
+                },
+                {
+                    "family":"Xue",
+                    "given":"Jiangtao"
+                },
+                {
+                    "family":"Zou",
+                    "given":"Yang"
+                },
+                {
+                    "family":"Ma",
+                    "given":"Yuxin"
+                },
+                {
+                    "family":"Xu",
+                    "given":"Junhan"
+                },
+                {
+                    "family":"Li",
+                    "given":"Yanming"
+                },
+                {
+                    "family":"Deng",
+                    "given":"Fei"
+                },
+                {
+                    "family":"Wang",
+                    "given":"Yiqian"
+                },
+                {
+                    "family":"Xing",
+                    "given":"Kai"
+                },
+                {
+                    "family":"Li",
+                    "given":"Zhou"
+                },
+                {
+                    "family":"Zou",
+                    "given":"Tong"
+                }
+            ],
+            "issued":{
+                "date-parts":[
+                    [
+                        "2025",
+                        4,
+                        29
+                    ]
+                ]
+            }
+        }
+    },
+    {
+        "title":"Diabetes: Non-Invasive Blood Glucose Monitoring Using Federated Learning with Biosensor Signals",
+        "authors":"Chellamani, Narmatha; Albelwi, Saleh Ali; Shanmuganathan, Manimurugan; Amirthalingam, Palanisamy; Paul, Anand",
+        "doi":"10.3390\/bios15040255",
+        "journal":"Biosensors",
+        "year":2025.0,
+        "abstract":"Diabetes is a growing global health concern, affecting millions and leading to severe complications if not properly managed. The primary challenge in diabetes management is maintaining blood glucose levels (BGLs) within a safe range to prevent complications such as renal failure, cardiovascular disease, and neuropathy. Traditional methods, such as finger-prick testing, often result in low patient adherence due to discomfort, invasiveness, and inconvenience. Consequently, there is an increasing need for non-invasive techniques that provide accurate BGL measurements. Photoplethysmography (PPG), a photosensitive method that detects blood volume variations, has shown promise for non-invasive glucose monitoring. Deep neural networks (DNNs) applied to PPG signals can predict BGLs with high accuracy. However, training DNN models requires large and diverse datasets, which are typically distributed across multiple healthcare institutions. Privacy concerns and regulatory restrictions further limit data sharing, making conventional centralized machine learning (ML) approaches less effective. To address these challenges, this study proposes a federated learning (FL)-based solution that enables multiple healthcare organizations to collaboratively train a global model without sharing raw patient data, thereby enhancing model performance while ensuring data privacy and security. In the data preprocessing stage, continuous wavelet transform (CWT) is applied to smooth PPG signals and remove baseline drift. Adaptive cycle-based segmentation (ACBS) is then used for signal segmentation, followed by particle swarm optimization (PSO) for feature selection, optimizing classification accuracy. The proposed system was evaluated on diverse datasets, including VitalDB and MUST, under various conditions with data collected during surgery and anesthesia. The model achieved a root mean square error (RMSE) of 19.1 mg\/dL, demonstrating superior predictive accuracy. Clarke error grid analysis (CEGA) confirmed the model's clinical reliability, with 99.31% of predictions falling within clinically acceptable limits. The FL-based approach outperformed conventional deep learning models, making it a promising method for non-invasive, privacy-preserving glucose monitoring.",
+        "url":null,
+        "language":"eng",
+        "original_data_full":{
+            "id":"http:\/\/zotero.org\/users\/17373037\/items\/NFCFC3W4",
+            "type":"article-journal",
+            "abstract":"Diabetes is a growing global health concern, affecting millions and leading to severe complications if not properly managed. The primary challenge in diabetes management is maintaining blood glucose levels (BGLs) within a safe range to prevent complications such as renal failure, cardiovascular disease, and neuropathy. Traditional methods, such as finger-prick testing, often result in low patient adherence due to discomfort, invasiveness, and inconvenience. Consequently, there is an increasing need for non-invasive techniques that provide accurate BGL measurements. Photoplethysmography (PPG), a photosensitive method that detects blood volume variations, has shown promise for non-invasive glucose monitoring. Deep neural networks (DNNs) applied to PPG signals can predict BGLs with high accuracy. However, training DNN models requires large and diverse datasets, which are typically distributed across multiple healthcare institutions. Privacy concerns and regulatory restrictions further limit data sharing, making conventional centralized machine learning (ML) approaches less effective. To address these challenges, this study proposes a federated learning (FL)-based solution that enables multiple healthcare organizations to collaboratively train a global model without sharing raw patient data, thereby enhancing model performance while ensuring data privacy and security. In the data preprocessing stage, continuous wavelet transform (CWT) is applied to smooth PPG signals and remove baseline drift. Adaptive cycle-based segmentation (ACBS) is then used for signal segmentation, followed by particle swarm optimization (PSO) for feature selection, optimizing classification accuracy. The proposed system was evaluated on diverse datasets, including VitalDB and MUST, under various conditions with data collected during surgery and anesthesia. The model achieved a root mean square error (RMSE) of 19.1 mg\/dL, demonstrating superior predictive accuracy. Clarke error grid analysis (CEGA) confirmed the model's clinical reliability, with 99.31% of predictions falling within clinically acceptable limits. The FL-based approach outperformed conventional deep learning models, making it a promising method for non-invasive, privacy-preserving glucose monitoring.",
+            "container-title":"Biosensors",
+            "DOI":"10.3390\/bios15040255",
+            "ISSN":"2079-6374",
+            "issue":"4",
+            "journalAbbreviation":"Biosensors (Basel)",
+            "language":"eng",
+            "note":"PMID: 40277568\nPMCID: PMC12024879",
+            "page":"255",
+            "source":"PubMed",
+            "title":"Diabetes: Non-Invasive Blood Glucose Monitoring Using Federated Learning with Biosensor Signals",
+            "title-short":"Diabetes",
+            "volume":"15",
+            "author":[
+                {
+                    "family":"Chellamani",
+                    "given":"Narmatha"
+                },
+                {
+                    "family":"Albelwi",
+                    "given":"Saleh Ali"
+                },
+                {
+                    "family":"Shanmuganathan",
+                    "given":"Manimurugan"
+                },
+                {
+                    "family":"Amirthalingam",
+                    "given":"Palanisamy"
+                },
+                {
+                    "family":"Paul",
+                    "given":"Anand"
+                }
+            ],
+            "issued":{
+                "date-parts":[
+                    [
+                        "2025",
+                        4,
+                        16
+                    ]
+                ]
+            }
+        }
+    },
+    {
+        "title":"A low-cost PPG sensor-based empirical study on healthy aging based on changes in PPG morphology",
+        "authors":"Saran Khalid, Muhammad; Shahid Quraishi, Ikramah; Wasim Nawaz, Muhammad; Sajjad, Hadia; Yaseen, Hira; Mehmood, Ahsan; Mahboob Ur Rahman, M.; Abbasi, Qammer H.",
+        "doi":"10.1088\/1361-6579\/ada246",
+        "journal":"Physiological Measurement",
+        "year":2025.0,
+        "abstract":"Objective. We study the changes in morphology of the photoplethysmography (PPG) signals-acquired from a select group of South Asian origin-through a low-cost PPG sensor, and correlate it with healthy aging which allows us to reliably estimate the vascular age and chronological age of a healthy person as well as the age group he\/she belongs to.Approach. Raw infrared PPG data is collected from the finger-tip of 173 apparently healthy subjects, aged 3-61 years, via a non-invasive low-cost MAX30102 PPG sensor. In addition, the following metadata is recorded for each subject: age, gender, height, weight, family history of cardiac disease, smoking history, vitals (heart rate and SpO2). The raw PPG data is conditioned and 62 features are then extracted based upon the first four PPG derivatives. Then, correlation-based feature-ranking is performed which retains 26 most important features. Finally, the feature set is fed to three machine learning classifiers, i.e. logistic regression, random forest, eXtreme Gradient Boosting (XGBoost), and two shallow neural networks: a feedforward neural network and a convolutional neural network.Main results. For the age group classification problem, the ensemble method XGboost stands out with an accuracy of 99% for both binary classification (3-20 years vs. 20+ years) and three-class classification (3-18 years, 18-23 years, 23+ years). For the vascular\/chronological age prediction problem, the ensemble random forest method stands out with a mean absolute error of 6.97 years.Significance. The results demonstrate that PPG is indeed a promising (i.e. low-cost, non-invasive) biomarker to study the healthy aging phenomenon.",
+        "url":null,
+        "language":"eng",
+        "original_data_full":{
+            "id":"http:\/\/zotero.org\/users\/17373037\/items\/GHKQUXA9",
+            "type":"article-journal",
+            "abstract":"Objective. We study the changes in morphology of the photoplethysmography (PPG) signals-acquired from a select group of South Asian origin-through a low-cost PPG sensor, and correlate it with healthy aging which allows us to reliably estimate the vascular age and chronological age of a healthy person as well as the age group he\/she belongs to.Approach. Raw infrared PPG data is collected from the finger-tip of 173 apparently healthy subjects, aged 3-61 years, via a non-invasive low-cost MAX30102 PPG sensor. In addition, the following metadata is recorded for each subject: age, gender, height, weight, family history of cardiac disease, smoking history, vitals (heart rate and SpO2). The raw PPG data is conditioned and 62 features are then extracted based upon the first four PPG derivatives. Then, correlation-based feature-ranking is performed which retains 26 most important features. Finally, the feature set is fed to three machine learning classifiers, i.e. logistic regression, random forest, eXtreme Gradient Boosting (XGBoost), and two shallow neural networks: a feedforward neural network and a convolutional neural network.Main results. For the age group classification problem, the ensemble method XGboost stands out with an accuracy of 99% for both binary classification (3-20 years vs. 20+ years) and three-class classification (3-18 years, 18-23 years, 23+ years). For the vascular\/chronological age prediction problem, the ensemble random forest method stands out with a mean absolute error of 6.97 years.Significance. The results demonstrate that PPG is indeed a promising (i.e. low-cost, non-invasive) biomarker to study the healthy aging phenomenon.",
+            "container-title":"Physiological Measurement",
+            "DOI":"10.1088\/1361-6579\/ada246",
+            "ISSN":"1361-6579",
+            "issue":"2",
+            "journalAbbreviation":"Physiol Meas",
+            "language":"eng",
+            "note":"PMID: 39706154",
+            "source":"PubMed",
+            "title":"A low-cost PPG sensor-based empirical study on healthy aging based on changes in PPG morphology",
+            "volume":"13",
+            "author":[
+                {
+                    "family":"Saran Khalid",
+                    "given":"Muhammad"
+                },
+                {
+                    "family":"Shahid Quraishi",
+                    "given":"Ikramah"
+                },
+                {
+                    "family":"Wasim Nawaz",
+                    "given":"Muhammad"
+                },
+                {
+                    "family":"Sajjad",
+                    "given":"Hadia"
+                },
+                {
+                    "family":"Yaseen",
+                    "given":"Hira"
+                },
+                {
+                    "family":"Mehmood",
+                    "given":"Ahsan"
+                },
+                {
+                    "family":"Mahboob Ur Rahman",
+                    "given":"M."
+                },
+                {
+                    "family":"Abbasi",
+                    "given":"Qammer H."
+                }
+            ],
+            "issued":{
+                "date-parts":[
+                    [
+                        "2025",
+                        2,
+                        7
+                    ]
+                ]
+            }
+        }
+    },
+    {
+        "title":"A pooling convolution model for multi-classification of ECG and PCG signals",
+        "authors":"Wang, Juliang; Zang, Junbin; An, Qi; Wang, Haoxin; Zhang, Zhidong",
+        "doi":"10.1080\/10255842.2023.2299697",
+        "journal":"Computer Methods in Biomechanics and Biomedical Engineering",
+        "year":2025.0,
+        "abstract":"Electrocardiogram (ECG) and phonocardiogram (PCG) signals are physiological signals generated throughout the cardiac cycle. The application of deep learning techniques to recognize ECG and PCG signals can greatly enhance the efficiency of cardiovascular disease detection. Therefore, we propose a series of straightforward and effective pooling convolutional models for the multi-classification of ECG and PCG signals. Initially, these signals undergo preprocessing. Subsequently, we design various structural blocks, including a stacked block (MCM) comprising convolutional layer and max-pooling layers, along with its variations, as well as a residual block (REC). By adjusting the number of structural blocks, these models can handle ECG and PCG data with different sampling rates. In the final tests, the models utilizing the MCM structural block achieved accuracies of 98.70 and 92.58% on the ECG and PCG fusion datasets, respectively. These accuracies surpass those of all networks utilizing its variations. Moreover, compared to the models employing the REC structural block, the accuracies are improved by 0.02 and 4.30%, respectively. Furthermore, this research has been validated through tests conducted on multiple ECG and PCG datasets, along with comparisons to other published literature. To further validate the generalizability of the model, an additional experiment involving the classification of a synchronized ECG-PCG dataset was conducted. This dataset is divided into seven different levels of fatigue based on the amount of exercise performed by each healthy subject during the testing process. The results indicate that the model using the MCM block also achieved the highest accuracy.",
+        "url":null,
+        "language":"eng",
+        "original_data_full":{
+            "id":"http:\/\/zotero.org\/users\/17373037\/items\/GZXJEQ3Q",
+            "type":"article-journal",
+            "abstract":"Electrocardiogram (ECG) and phonocardiogram (PCG) signals are physiological signals generated throughout the cardiac cycle. The application of deep learning techniques to recognize ECG and PCG signals can greatly enhance the efficiency of cardiovascular disease detection. Therefore, we propose a series of straightforward and effective pooling convolutional models for the multi-classification of ECG and PCG signals. Initially, these signals undergo preprocessing. Subsequently, we design various structural blocks, including a stacked block (MCM) comprising convolutional layer and max-pooling layers, along with its variations, as well as a residual block (REC). By adjusting the number of structural blocks, these models can handle ECG and PCG data with different sampling rates. In the final tests, the models utilizing the MCM structural block achieved accuracies of 98.70 and 92.58% on the ECG and PCG fusion datasets, respectively. These accuracies surpass those of all networks utilizing its variations. Moreover, compared to the models employing the REC structural block, the accuracies are improved by 0.02 and 4.30%, respectively. Furthermore, this research has been validated through tests conducted on multiple ECG and PCG datasets, along with comparisons to other published literature. To further validate the generalizability of the model, an additional experiment involving the classification of a synchronized ECG-PCG dataset was conducted. This dataset is divided into seven different levels of fatigue based on the amount of exercise performed by each healthy subject during the testing process. The results indicate that the model using the MCM block also achieved the highest accuracy.",
+            "container-title":"Computer Methods in Biomechanics and Biomedical Engineering",
+            "DOI":"10.1080\/10255842.2023.2299697",
+            "ISSN":"1476-8259",
+            "issue":"5",
+            "journalAbbreviation":"Comput Methods Biomech Biomed Engin",
+            "language":"eng",
+            "note":"PMID: 38193152",
+            "page":"628-641",
+            "source":"PubMed",
+            "title":"A pooling convolution model for multi-classification of ECG and PCG signals",
+            "volume":"28",
+            "author":[
+                {
+                    "family":"Wang",
+                    "given":"Juliang"
+                },
+                {
+                    "family":"Zang",
+                    "given":"Junbin"
+                },
+                {
+                    "family":"An",
+                    "given":"Qi"
+                },
+                {
+                    "family":"Wang",
+                    "given":"Haoxin"
+                },
+                {
+                    "family":"Zhang",
+                    "given":"Zhidong"
+                }
+            ],
+            "issued":{
+                "date-parts":[
+                    [
+                        "2025",
+                        4
+                    ]
+                ]
+            }
+        }
+    },
+    {
+        "title":"Development and Evaluation of a Deep Learning-Based Pulmonary Hypertension Screening Algorithm Using a Digital Stethoscope",
+        "authors":"Guo, Ling; Khobragade, Nivedita; Kieu, Spencer; Ilyas, Suleman; Nicely, Preston N.; Asiedu, Emmanuel K.; Lima, Fabio V.; Currie, Caroline; Lastowski, Emileigh; Choudhary, Gaurav",
+        "doi":"10.1161\/JAHA.124.036882",
+        "journal":"Journal of the American Heart Association",
+        "year":2025.0,
+        "abstract":"BACKGROUND: Despite the poor outcomes related to the presence of pulmonary hypertension, it often goes undiagnosed in part because of low suspicion and screening tools not being easily accessible such as echocardiography. A new readily available screening tool to identify elevated pulmonary artery systolic pressures is needed to help with the prognosis and timely treatment of underlying causes such as heart failure or pulmonary vascular remodeling. We developed a deep learning-based method that uses phonocardiograms (PCGs) for the detection of elevated pulmonary artery systolic pressure, an indicator of pulmonary hypertension.\nMETHODS: Approximately 6000 PCG recordings with the corresponding echocardiogram-based estimated pulmonary artery systolic pressure values, as well as \u2248169\u2009000 PCG recordings without associated echocardiograms, were used for training a deep convolutional network to detect pulmonary artery systolic pressures \u226540\u2009mm\u2009Hg in a semisupervised manner. Each 15-second PCG, recorded using a digital stethoscope, was processed to generate 5-second mel-spectrograms. An additional labeled data set of 196 patients was used for testing. GradCAM++ was used to visualize high importance segments contributing to the network decision.\nRESULTS: An average area under the receiver operator characteristic curve of 0.79 was obtained across 5 cross-validation folds. The testing data set gave a sensitivity of 0.71 and a specificity of 0.73, with pulmonic and left subclavicular locations having higher sensitivities. GradCAM++ technique highlighted physiologically meaningful PCG segments in example pulmonary hypertension recordings.\nCONCLUSIONS: We demonstrated the feasibility of using digital stethoscopes in conjunction with deep learning algorithms as a low-cost, noninvasive, and easily accessible screening tool for early detection of pulmonary hypertension.",
+        "url":null,
+        "language":"eng",
+        "original_data_full":{
+            "id":"http:\/\/zotero.org\/users\/17373037\/items\/GWLR2ING",
+            "type":"article-journal",
+            "abstract":"BACKGROUND: Despite the poor outcomes related to the presence of pulmonary hypertension, it often goes undiagnosed in part because of low suspicion and screening tools not being easily accessible such as echocardiography. A new readily available screening tool to identify elevated pulmonary artery systolic pressures is needed to help with the prognosis and timely treatment of underlying causes such as heart failure or pulmonary vascular remodeling. We developed a deep learning-based method that uses phonocardiograms (PCGs) for the detection of elevated pulmonary artery systolic pressure, an indicator of pulmonary hypertension.\nMETHODS: Approximately 6000 PCG recordings with the corresponding echocardiogram-based estimated pulmonary artery systolic pressure values, as well as \u2248169\u2009000 PCG recordings without associated echocardiograms, were used for training a deep convolutional network to detect pulmonary artery systolic pressures \u226540\u2009mm\u2009Hg in a semisupervised manner. Each 15-second PCG, recorded using a digital stethoscope, was processed to generate 5-second mel-spectrograms. An additional labeled data set of 196 patients was used for testing. GradCAM++ was used to visualize high importance segments contributing to the network decision.\nRESULTS: An average area under the receiver operator characteristic curve of 0.79 was obtained across 5 cross-validation folds. The testing data set gave a sensitivity of 0.71 and a specificity of 0.73, with pulmonic and left subclavicular locations having higher sensitivities. GradCAM++ technique highlighted physiologically meaningful PCG segments in example pulmonary hypertension recordings.\nCONCLUSIONS: We demonstrated the feasibility of using digital stethoscopes in conjunction with deep learning algorithms as a low-cost, noninvasive, and easily accessible screening tool for early detection of pulmonary hypertension.",
+            "container-title":"Journal of the American Heart Association",
+            "DOI":"10.1161\/JAHA.124.036882",
+            "ISSN":"2047-9980",
+            "issue":"3",
+            "journalAbbreviation":"J Am Heart Assoc",
+            "language":"eng",
+            "note":"PMID: 39895552\nPMCID: PMC12074742",
+            "page":"e036882",
+            "source":"PubMed",
+            "title":"Development and Evaluation of a Deep Learning-Based Pulmonary Hypertension Screening Algorithm Using a Digital Stethoscope",
+            "volume":"14",
+            "author":[
+                {
+                    "family":"Guo",
+                    "given":"Ling"
+                },
+                {
+                    "family":"Khobragade",
+                    "given":"Nivedita"
+                },
+                {
+                    "family":"Kieu",
+                    "given":"Spencer"
+                },
+                {
+                    "family":"Ilyas",
+                    "given":"Suleman"
+                },
+                {
+                    "family":"Nicely",
+                    "given":"Preston N."
+                },
+                {
+                    "family":"Asiedu",
+                    "given":"Emmanuel K."
+                },
+                {
+                    "family":"Lima",
+                    "given":"Fabio V."
+                },
+                {
+                    "family":"Currie",
+                    "given":"Caroline"
+                },
+                {
+                    "family":"Lastowski",
+                    "given":"Emileigh"
+                },
+                {
+                    "family":"Choudhary",
+                    "given":"Gaurav"
+                }
+            ],
+            "issued":{
+                "date-parts":[
+                    [
+                        "2025",
+                        2,
+                        4
+                    ]
+                ]
+            }
+        }
+    },
+    {
+        "title":"Enhancing pediatric congenital heart disease detection using customized 1D CNN algorithm and phonocardiogram signals",
+        "authors":"Haq, Ihtisham Ul; Husnain, Ghassan; Ghadi, Yazeed Yasin; Innab, Nisreen; Alajmi, Masoud; Aljuaid, Hanan",
+        "doi":"10.1016\/j.heliyon.2025.e42257",
+        "journal":"Heliyon",
+        "year":2025.0,
+        "abstract":"Congenital heart disease (CHD), impacting around 1\u00a0% of infants worldwide, constitutes a significant healthcare challenge. Early detection is crucial, however constrained by the intricacies of conventional diagnostic techniques such as auscultation and echocardiography. This research presents a tailored one-dimensional convolutional neural network (1D-CNN) for the classification of phonocardiogram (PCG) signals into normal or abnormal categories, providing an automated and efficient solution for congenital heart disease (CHD) diagnosis. The model was trained on a composite dataset consisting of local pediatric PCG signals and publicly accessible dataset. Preprocessing methods, such as low- and high-pass filtering (60-650\u00a0Hz), resampling, and noise reduction, were utilized to enhance signal quality. Data augmentation techniques, including chunking, padding, and pitch-shifting, were employed to rectify dataset imbalances and improve model efficacy. Experimental results indicate substantial enhancements, attaining an accuracy of 98.56\u00a0%, precision of 98.56\u00a0%, F1 score of 98.55\u00a0%, sensitivity of 0.98, and specificity of 0.99. The comparative analysis demonstrates the proposed approach's superiority over current methods regarding accuracy and reliability. The research highlights the promise of combining modern signal processing with deep learning for efficient CHD screening. The suggested model exhibits outstanding performance yet, issues like dataset variability and noise persist. Future endeavors involve extending to multiclass categorization and assessing performance across a wider range of medical problems. This study represents a significant advancement in accessible, automated CHD diagnoses, enhancing clinical competence to elevate pediatric treatment.",
+        "url":null,
+        "language":"eng",
+        "original_data_full":{
+            "id":"http:\/\/zotero.org\/users\/17373037\/items\/KQBHMUUL",
+            "type":"article-journal",
+            "abstract":"Congenital heart disease (CHD), impacting around 1\u00a0% of infants worldwide, constitutes a significant healthcare challenge. Early detection is crucial, however constrained by the intricacies of conventional diagnostic techniques such as auscultation and echocardiography. This research presents a tailored one-dimensional convolutional neural network (1D-CNN) for the classification of phonocardiogram (PCG) signals into normal or abnormal categories, providing an automated and efficient solution for congenital heart disease (CHD) diagnosis. The model was trained on a composite dataset consisting of local pediatric PCG signals and publicly accessible dataset. Preprocessing methods, such as low- and high-pass filtering (60-650\u00a0Hz), resampling, and noise reduction, were utilized to enhance signal quality. Data augmentation techniques, including chunking, padding, and pitch-shifting, were employed to rectify dataset imbalances and improve model efficacy. Experimental results indicate substantial enhancements, attaining an accuracy of 98.56\u00a0%, precision of 98.56\u00a0%, F1 score of 98.55\u00a0%, sensitivity of 0.98, and specificity of 0.99. The comparative analysis demonstrates the proposed approach's superiority over current methods regarding accuracy and reliability. The research highlights the promise of combining modern signal processing with deep learning for efficient CHD screening. The suggested model exhibits outstanding performance yet, issues like dataset variability and noise persist. Future endeavors involve extending to multiclass categorization and assessing performance across a wider range of medical problems. This study represents a significant advancement in accessible, automated CHD diagnoses, enhancing clinical competence to elevate pediatric treatment.",
+            "container-title":"Heliyon",
+            "DOI":"10.1016\/j.heliyon.2025.e42257",
+            "ISSN":"2405-8440",
+            "issue":"3",
+            "journalAbbreviation":"Heliyon",
+            "language":"eng",
+            "note":"PMID: 39959496\nPMCID: PMC11830292",
+            "page":"e42257",
+            "source":"PubMed",
+            "title":"Enhancing pediatric congenital heart disease detection using customized 1D CNN algorithm and phonocardiogram signals",
+            "volume":"11",
+            "author":[
+                {
+                    "family":"Haq",
+                    "given":"Ihtisham Ul"
+                },
+                {
+                    "family":"Husnain",
+                    "given":"Ghassan"
+                },
+                {
+                    "family":"Ghadi",
+                    "given":"Yazeed Yasin"
+                },
+                {
+                    "family":"Innab",
+                    "given":"Nisreen"
+                },
+                {
+                    "family":"Alajmi",
+                    "given":"Masoud"
+                },
+                {
+                    "family":"Aljuaid",
+                    "given":"Hanan"
+                }
+            ],
+            "issued":{
+                "date-parts":[
+                    [
+                        "2025",
+                        2,
+                        15
+                    ]
+                ]
+            }
+        }
+    }
+]

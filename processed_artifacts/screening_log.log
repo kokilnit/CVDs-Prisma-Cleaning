@@ -1,0 +1,56 @@
+2025-06-19 11:33:47,365 - INFO - Logging configured. Logs will be saved to: processed_artifacts\screening_log.log
+2025-06-19 11:33:47,365 - INFO - --- Starting Full Pipeline Step-by-Step Test with Actual Data ---
+2025-06-19 11:33:47,368 - INFO - Initiating data loading step.
+2025-06-19 11:33:47,369 - INFO - Attempting to load data from: D:\summer internship\prisma_cleaning\article_data.json
+2025-06-19 11:33:47,429 - INFO - Successfully loaded initial raw records: 3337
+2025-06-19 11:33:47,439 - WARNING - Abstracts missing for 1751 out of 3337 records.
+2025-06-19 11:33:47,466 - INFO - Data loading complete. Loaded 3337 records.
+2025-06-19 11:33:47,467 - INFO - Initiating simple deduplication step.
+2025-06-19 11:33:47,469 - INFO - Starting simple duplicate removal. Initial records for deduplication: 3337
+2025-06-19 11:33:47,528 - INFO - Simple duplicate removal complete. Records removed: 2175
+2025-06-19 11:33:47,528 - INFO - Records remaining after deduplication: 1162
+2025-06-19 11:33:47,529 - INFO - Starting review article filtering. Records before filtering: 1162
+2025-06-19 11:33:47,636 - INFO - Review article filtering complete. Review articles removed: 158
+2025-06-19 11:33:47,637 - INFO - Records remaining after review filtering: 1004
+2025-06-19 11:33:47,637 - INFO - Starting missing abstract filtering. Records before filtering: 1004
+2025-06-19 11:33:47,638 - INFO - Missing abstract filtering complete. Articles with missing abstracts removed: 502
+2025-06-19 11:33:47,638 - INFO - Records remaining after missing abstract filtering: 502
+2025-06-19 11:33:47,638 - INFO - Starting evaluation metric filtering. Records before filtering: 502
+2025-06-19 11:33:47,698 - INFO - Evaluation metric filtering complete. Articles without required metrics removed: 125
+2025-06-19 11:33:47,698 - INFO - Records remaining after evaluation metric filtering: 377
+2025-06-19 11:33:47,699 - INFO - Starting missing language filtering. Records before filtering: 377
+2025-06-19 11:33:47,699 - INFO - Missing language filtering complete. Articles with missing language removed: 222
+2025-06-19 11:33:47,700 - INFO - Records remaining after missing language filtering: 155
+2025-06-19 11:33:47,704 - INFO - Final screened data saved to processed_artifacts\Final_Screening.json
+2025-06-19 11:33:47,706 - INFO - Latest papers (year 2025) saved to processed_artifacts\Latest_Papers.json
+2025-06-19 11:33:47,706 - INFO - Number of 2025 papers: 16
+2025-06-19 11:33:47,822 - INFO - Simple deduplication complete. 155 records remaining.
+2025-06-19 11:33:47,823 - INFO - --- Full Pipeline Step-by-Step Test Finished ---
+2025-06-20 10:14:14,879 - INFO - Logging configured. Logs will be saved to: processed_artifacts\screening_log.log
+2025-06-20 10:14:14,880 - INFO - --- Starting Full Pipeline Step-by-Step Test with Actual Data ---
+2025-06-20 10:14:14,883 - INFO - Initiating data loading step.
+2025-06-20 10:14:14,884 - INFO - Attempting to load data from: D:\summer internship\signal_1D\article_data.json
+2025-06-20 10:14:14,983 - INFO - Successfully loaded initial raw records: 3337
+2025-06-20 10:14:14,995 - WARNING - Abstracts missing for 1751 out of 3337 records.
+2025-06-20 10:14:15,096 - INFO - Data loading complete. Loaded 3337 records.
+2025-06-20 10:14:15,097 - INFO - Initiating simple deduplication step.
+2025-06-20 10:14:15,099 - INFO - Starting simple duplicate removal. Initial records for deduplication: 3337
+2025-06-20 10:14:15,173 - INFO - Simple duplicate removal complete. Records removed: 2175
+2025-06-20 10:14:15,174 - INFO - Records remaining after deduplication: 1162
+2025-06-20 10:14:15,175 - INFO - Starting review article filtering. Records before filtering: 1162
+2025-06-20 10:14:15,283 - INFO - Review article filtering complete. Review articles removed: 158
+2025-06-20 10:14:15,284 - INFO - Records remaining after review filtering: 1004
+2025-06-20 10:14:15,284 - INFO - Starting missing abstract filtering. Records before filtering: 1004
+2025-06-20 10:14:15,285 - INFO - Missing abstract filtering complete. Articles with missing abstracts removed: 502
+2025-06-20 10:14:15,286 - INFO - Records remaining after missing abstract filtering: 502
+2025-06-20 10:14:15,286 - INFO - Starting evaluation metric filtering. Records before filtering: 502
+2025-06-20 10:14:15,371 - INFO - Evaluation metric filtering complete. Articles without required metrics removed: 125
+2025-06-20 10:14:15,371 - INFO - Records remaining after evaluation metric filtering: 377
+2025-06-20 10:14:15,372 - INFO - Starting missing language filtering. Records before filtering: 377
+2025-06-20 10:14:15,373 - INFO - Missing language filtering complete. Articles with missing language removed: 222
+2025-06-20 10:14:15,373 - INFO - Records remaining after missing language filtering: 155
+2025-06-20 10:14:15,379 - INFO - Final screened data saved to processed_artifacts\Final_Screening.json
+2025-06-20 10:14:15,383 - INFO - Latest papers (year 2025) saved to processed_artifacts\Latest_Papers.json
+2025-06-20 10:14:15,383 - INFO - Number of 2025 papers: 16
+2025-06-20 10:14:15,612 - INFO - Simple deduplication complete. 155 records remaining.
+2025-06-20 10:14:15,614 - INFO - --- Full Pipeline Step-by-Step Test Finished ---
